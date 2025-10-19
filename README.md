@@ -19,10 +19,10 @@ The dataset includes the following attributes for each drink:
 
 Based on a balance of nutrition, purity, and affordability:
 
-- **Best Orange Drink**: `Raw Pressery Orange`  
+- **Best Orange Drink**: `Real Orange`  
   - 60% juice, 0g sugar, no preservatives, ₹10
 
-- **Best Mango Drink**: `Raw Pressery Mango`  
+- **Best Mango Drink**: `Real Mango`  
   - 54% juice, low sugar (3.4g), no preservatives, ₹40
 
 These selections prioritize high juice content, minimal additives, and reasonable nutrient levels.
